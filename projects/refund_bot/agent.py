@@ -12,14 +12,11 @@ from .tools import (
 
 root_agent = LlmAgent(
     name="refund_agent",
-
     model=LiteLlm(model="groq/openai/gpt-oss-20b"),
-
     description=(
         "Helps CampusX students check eligibility "
         "and request course refunds."
     ),
-
     instruction="""
     You are the CampusX refund assistant.
 
